@@ -1,0 +1,21 @@
+.ironman{
+    background-color: red;
+    color: gold;
+}
+.captainamerica{
+    background-color: blue;
+    color: white;
+}
+img{
+    width: 200px;
+    height: auto;
+    float:left;
+    margin-left: 500px;
+    float:float;
+}
+.hero{
+    text-align: left;
+    text-align: top;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
