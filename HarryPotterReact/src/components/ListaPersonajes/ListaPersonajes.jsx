@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Personaje from "../personaje/personaje.jsx";
+import Personaje from "..\Personaje\personaje.jsx";
 
 const URLS = {
     todos: "https://hp-api.onrender.com/api/characters"
@@ -41,5 +41,3 @@ export default function ListaPersonajes() {
         </div>
     );
 }
-
-export default ListaPersonajes;
