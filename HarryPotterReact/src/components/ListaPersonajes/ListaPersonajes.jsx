@@ -1,9 +1,5 @@
 import { useState, useEffect } from "react";
-import Personaje from "..\Personaje\personaje.jsx";
-
-const URLS = {
-    todos: "https://hp-api.onrender.com/api/characters"
-};
+import Personaje from "../Personaje/personaje.jsx";
 
 export default function ListaPersonajes() {
     const [personajes, setPersonajes] = useState([]);

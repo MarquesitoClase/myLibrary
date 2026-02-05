@@ -1,29 +1,37 @@
-import ListaPersonajes from "../ListaPersonajes/ListaPersonajes";
+export default function Personaje({
+    nombre,
+    imagen,
+    alias,
+    genero,
+    nacimiento,
+    varita,
+    casa
+}) {
+    const aliasFinal = !alias || alias.length === 0 ? ["sin alias"] : alias;
+    const nacimientoFinal = nacimiento || "sin datos";
+    const varitaFinal = varita || "sin datos";
 
-export default function Personaje({ nombre, imagen, alias, genero, nacimiento, varita, casa }) {
-    if (!alias || alias.length === 0) alias = ["sin alias"];
-    if (!nacimiento) nacimiento = "sin datos";
-    if (!varita) varita = "sin datos";
-    if (genero === "male") genero = "hombre";
-    if (genero === "female") genero = "mujer";
-    if (casa === "Gryffindor") casa = "🦁";
-    if (casa === "Slytherin") casa = "🐍";
-    if (casa === "Hufflepuff") casa = "🦡";
-    if (casa === "Ravenclaw") casa = "🦅";
+    const generoFinal =
+        genero === "male" ? "hombre" :
+            genero === "female" ? "mujer" :
+                genero;
+
+    const casaFinal = {
+        Gryffindor: "🦁",
+        Slytherin: "🐍",
+        Hufflepuff: "🦡",
+        Ravenclaw: "🦅"
+    }[casa] || casa;
 
     return (
-        <div className="grid-personajes">
-            {ListaPersonajes.mapersonaje => (
-            <div className="Personaje">
-                <h2>{nombre}</h2>
-                <img src={imagen} alt={nombre} />
-                <p><strong>Alias:</strong> {alias.join(", ")}</p>
-                <p><strong>Género:</strong> {genero}</p>
-                <p><strong>Nacimiento:</strong> {nacimiento}</p>
-                <p><strong>Varita:</strong> {varita}</p>
-                <p><strong>Casa:</strong> {casa}</p>
-            </div>)
-}
+        <div className="Personaje">
+            <h2>{nombre}</h2>
+            <img src={imagen} alt={nombre} />
+            <p><strong>Alias:</strong> {aliasFinal.join(", ")}</p>
+            <p><strong>Género:</strong> {generoFinal}</p>
+            <p><strong>Nacimiento:</strong> {nacimientoFinal}</p>
+            <p><strong>Varita:</strong> {varitaFinal}</p>
+            <p><strong>Casa:</strong> {casaFinal}</p>
         </div>
     );
 }
