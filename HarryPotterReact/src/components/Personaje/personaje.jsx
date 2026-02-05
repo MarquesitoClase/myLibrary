@@ -22,16 +22,4 @@ export default function Personaje({
         Hufflepuff: "🦡",
         Ravenclaw: "🦅"
     }[casa] || casa;
-
-    return (
-        <div className="Personaje">
-            <h2>{nombre}</h2>
-            <img src={imagen} alt={nombre} />
-            <p><strong>Alias:</strong> {aliasFinal.join(", ")}</p>
-            <p><strong>Género:</strong> {generoFinal}</p>
-            <p><strong>Nacimiento:</strong> {nacimientoFinal}</p>
-            <p><strong>Varita:</strong> {varitaFinal}</p>
-            <p><strong>Casa:</strong> {casaFinal}</p>
-        </div>
-    );
 }

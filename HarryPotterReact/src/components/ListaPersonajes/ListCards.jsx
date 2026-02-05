@@ -1,5 +1,9 @@
-import { useState, useEffect } from "react";
-import Personaje from "../Personaje/personaje.jsx";
+import { useState, useEffect } from "react"
+import Personaje from "../Personaje/personaje.jsx"
+
+const URLS = {
+    todos: "https://hp-api.onrender.com/api/characters"
+};
 
 export default function ListaPersonajes() {
     const [personajes, setPersonajes] = useState([]);
@@ -10,7 +14,7 @@ export default function ListaPersonajes() {
                 const respuesta = await fetch(URLS.todos);
                 if (!respuesta.ok) throw new Error(`Error al obtener los personajes: ${respuesta.status}`);
                 const datos = await respuesta.json();
-
+                setPersonajes(datos);
             } catch (err) {
                 console.error(err);
                 setPersonajes([]);
