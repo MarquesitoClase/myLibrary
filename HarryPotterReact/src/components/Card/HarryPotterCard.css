@@ -1,0 +1,44 @@
+.hp-card {
+    background: #1e1713;
+    color: white;
+    border-radius: 10px;
+    padding: 16px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    transition: background 0.3s ease;
+}
+
+.hp-card img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.hp-card h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.hp-card p {
+    margin: 4px 0 0 0;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
+
+.hp-card.gryffindor {
+    background: #7f0909;
+}
+
+.hp-card.slytherin {
+    background: #1a472a;
+}
+
+.hp-card.hufflepuff {
+    background: #ecb939;
+    color: #000;
+}
+
+.hp-card.ravenclaw {
+    background: #0e1a40;
+}
