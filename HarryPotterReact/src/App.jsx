@@ -1,12 +1,16 @@
 import { useState } from 'react'
 import './App.css'
-import ListaPersonajes from './components/ListaPersonajes/ListaPersonajes'
+
+import Header from './components/Header/Header.jsx'
+import Footer from './components/Footer/Footer.jsx'
 
 function App() {
+  const [count, setCount] = useState(0)
 
   return (
     <>
-      <ListaPersonajes />
+      <Header />
+      <Footer />
     </>
   )
 }
