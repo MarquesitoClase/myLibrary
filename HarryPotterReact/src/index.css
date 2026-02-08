@@ -54,7 +54,7 @@ button:focus-visible {
 }
 
 .footerHarryPother {
-    with 100%;
+    width: 100%;
     padding: 18px 0;
     border-top: 1px solid var(--hp-gold-soft);
     box-shadow: var(--hp-shadow);
@@ -72,3 +72,20 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+.hp-card {
+    color: white;
+    border-radius: 10px;
+    padding: 16px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    border: 1px solid #1e1713;
+    transition: background 0.3s ease;
+}
+
+.hp-card.gryffindor { background-color: rgba(255, 0, 0, 0.5); }
+.hp-card.slytherin { background-color: rgba(0, 128, 0, 0.5); }
+.hp-card.hufflepuff { background-color: rgba(255, 255, 0, 0.5); color: black; }
+.hp-card.ravenclaw { background-color: rgba(0, 0, 255, 0.5); }
+.hp-card.no-house { background-color: rgba(128, 128, 128, 0.3); }
